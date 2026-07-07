@@ -27,7 +27,11 @@ Learn how to:
 - Python 3.10+
 - pip
 - Virtual Environment (recommended)
-
+- py -m venv .venv
+- .venv/Scripts/activate
+- pip install grandalf
+- pip install langgraph
+- py step1.py
 ---
 
 ## 📦 Installation
