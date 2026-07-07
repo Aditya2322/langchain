@@ -17,3 +17,23 @@ Learn how to:
 ---
 
 ## 📂 Project Structure
+
+
+
+---
+
+## 🛠️ Prerequisites
+
+- Python 3.10+
+- pip
+- Virtual Environment (recommended)
+
+---
+
+## 📦 Installation
+
+### 1. Clone the repository
+
+```bash
+git clone <repository-url>
+cd <repository-name>
